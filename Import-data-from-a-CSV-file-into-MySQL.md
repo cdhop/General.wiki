@@ -76,3 +76,5 @@ The field names should match the names in the csv header row.  After creating th
 Run select queries against the affected tables to ensure that you successfully imported the data.
 
 #### Step 7: Drop the import_data table from the database.
+
+    mysql> drop table import_data;
