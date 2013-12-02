@@ -73,4 +73,6 @@ The field names should match the names in the csv header row.  After creating th
 
 #### Step 6: Verify that the imported data is present in the existing tables;
 
+Run select queries against the affected tables to ensure that you successfully imported the data.
+
 #### Step 7: Drop the import_data table from the database.
