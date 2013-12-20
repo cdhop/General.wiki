@@ -13,7 +13,7 @@ In case you are particularly security conscious, you can generate the private ke
 ## Step-by-step key and CSR generation
 
 
-First step, Generating the private key
+First step, Generating the private key (omit the '-des3' if you don't want the private key encrypted)
 
      $ openssl genrsa -des3 -out yourdomain.key 2048
 
