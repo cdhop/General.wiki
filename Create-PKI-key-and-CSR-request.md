@@ -13,4 +13,18 @@ In case you are particularly security conscious, you can generate the private ke
 ## Step-by-step key and CSR generation
 
 
+First step, Generating the private key
+
+     $ openssl genrsa -des3 -out yourdomain.key 2048
+
+Second step, Generating the CSR
+
+     $ openssl openssl req -new -key yourdomain.key -out yourdomain.csr
+
+## Sign your own (or others) keys
+
+Use the example command below (changing the names as needed)
+
+     $ openssl x509 -req -days 365 -in yourdomain.csr -signkey yourdomain.key -out yourdomain.crt
+
 
