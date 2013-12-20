@@ -10,6 +10,14 @@ In case you are particularly security conscious, you can generate the private ke
 
      $ openssl req -new -newkey rsa:2048 -keyout yourdomain.key -out yourdomain.csr
 
+## Unencrypt an encrypted key
+
+     $ openssl rsa -in yourdomain.key -out yourdomain.plaintext.key
+
+## Encrypt a plain text key
+
+     $ openssl rsa -des3 -in yourdomain.plaintext.key -out yourdomain.cypher.key
+
 ## Step-by-step key and CSR generation
 
 
