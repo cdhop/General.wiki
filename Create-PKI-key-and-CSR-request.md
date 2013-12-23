@@ -35,4 +35,19 @@ Use the example command below (changing the names as needed)
 
      $ openssl x509 -req -days 365 -in yourdomain.csr -signkey yourdomain.key -out yourdomain.crt
 
+## View CSR details
+
+     $ openssl req -text -in yourdomain.csr -noout
+
+## View private key details
+
+     $ openssl rsa -text -in yourdomain.key
+
+## Create a CSR from an existing certificate
+
+     $ openssl x509 -x509toreq -in yourdomain.crt -out yourdomain.csr -signkey yourdomain.key
+
+## Examine Certificates
+
+     $ openssl x509 -text -in yourdomain.crt -noout
 
