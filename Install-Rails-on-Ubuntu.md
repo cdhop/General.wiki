@@ -32,7 +32,7 @@ Add users to the 'rvm' group
 
 Install ruby
 
-    # rvm install ruby-2.1.0
+    # rvm install ruby
 
 Install rails
 
