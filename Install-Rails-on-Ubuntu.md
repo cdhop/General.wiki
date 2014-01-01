@@ -80,7 +80,7 @@ It will also display an example virtual host configuration for a rack-based webs
 
 You will want to change the DocumentRoot and the Directory path to match the location of your Rails (or other framework) app.
 
-## Restart the Apache Server
+Restart the Apache Server
 
     # service apache2 restart
 
