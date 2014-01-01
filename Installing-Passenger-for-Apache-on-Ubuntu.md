@@ -2,3 +2,4 @@ In order to run rack-based webframeworks in production on Ubuntu using Apache it
 
      $ sudo apt-get install libapache2-mod-passenger
 
+One problem (currently) with using the 'deb' packages and 'apt-get' on Ubuntu is that they will not work, or work after making significant fixes for Rails.  Hopefully, the next version of Ubuntu (14.04) will fix this issue.  This will work for Sinatra though.
