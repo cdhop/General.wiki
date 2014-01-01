@@ -64,6 +64,8 @@ Once it has compiled the module, it will provide you with the lines which you ne
     PassengerRoot /usr/local/rvm/gems/ruby-2.1.0/gems/passenger-4.0.30
     PassengerDefaultRuby /usr/local/rvm/wrappers/ruby-2.1.0/ruby
 
+Note: the paths in each of example lines above may vary.
+
 It will also display an example virtual host configuration for a rack-based website/webapp (for example: Rails or Sinatra):
 
     <VirtualHost *:80>
