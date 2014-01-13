@@ -33,3 +33,25 @@ All commands (but not queries) inside SQLite start with a '.' (period).
         bar text
     );
 
+## Listing Databases and Tables
+
+To view all Databases 
+
+    sqlite> .databases
+
+To view all Tables
+
+    sqlite> .tables
+
+## Dump/Export Database information
+
+    sqlite> .output /path/foo.sql
+
+or
+
+    sqlite> .dump
+
+## Import information 
+
+    sqlite> .read /path/foo.sql
+
