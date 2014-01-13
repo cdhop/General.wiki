@@ -15,3 +15,21 @@ If you want to make the response easier to read then, add the '-csv' '-header' o
     $ sqlite3 -csv -header database_file.db "select * from table"
 
 To create a csv file, use the above example and redirect the output to a file.
+
+## Formatting Query Output inside SQLite
+
+You can specify the format of results inside the SQLite environment. 
+
+    sqlite> .mode columns
+    sqlite> .headers on
+
+All commands (but not queries) inside SQLite start with a '.' (period).
+
+## Creating tables
+
+    sqlite> create table foo 
+    (
+        id integer primary key, 
+        bar text
+    );
+
