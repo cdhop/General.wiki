@@ -55,3 +55,8 @@ or
 
     sqlite> .read /path/foo.sql
 
+## Get Help
+
+    sqlite> .help
+
+This will list all commands with an explanation of what they do.
