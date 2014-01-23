@@ -1,4 +1,4 @@
-SQLite is a lightweight, portable database which can be very useful in development environments.  Here are some tips on some common commands.
+SQLite is multi-platform, lightweight database management system.  All the data, and meta-data is stored in a single file, thus making it very portable and useful in single-user applications, and as a database backend in development environments.  Here are some tips on some common commands.
 
 ## Open/Create a Database
 
@@ -16,14 +16,18 @@ If you want to make the response easier to read then, add the '-csv' '-header' o
 
 To create a csv file, use the above example and redirect the output to a file.
 
-## Formatting Query Output inside SQLite
+## Inside the SQLite Environment
 
-You can specify the format of results inside the SQLite environment. 
+SQLite provides a command-line environment with a minimal user interface.  This can be useful during development and troubleshooting a higher-level application built on top of sqlite.
+
+All commands (but not queries) inside SQLite start with a '.' (period).  Queries are entered using standard syntax, and are terminated with a ';' (semi-colon).
+
+## Formatting Query Output 
+
+You can specify the format of results inside the SQLite environment. For Example:
 
     sqlite> .mode columns
     sqlite> .headers on
-
-All commands (but not queries) inside SQLite start with a '.' (period).
 
 ## Creating tables
 
@@ -51,9 +55,13 @@ or
 
     sqlite> .dump
 
-## Import information 
+## Read/Execute file with SQL statements  
 
     sqlite> .read /path/foo.sql
+
+## Leave the SQLite command line environment
+
+    sqlite> .quit
 
 ## Get Help
 
