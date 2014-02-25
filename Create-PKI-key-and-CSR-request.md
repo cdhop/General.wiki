@@ -29,7 +29,7 @@ Second step, Generating the CSR
 
      $ openssl openssl req -new -key yourdomain.key -out yourdomain.csr
 
-## Sign your own (or others) certificates
+## Sign CSRs/generate certificates
 
 Use the example command below (changing the names as needed)
 
