@@ -17,3 +17,6 @@ Install i2p using apt-get:
 
     # apt-get install i2p i2p-keyring
 
+### Remember
+
+Configure your browser to use a manual proxy and set http to 127.0.0.1 port 4444 and https 127.0.0.1 port 4445.
