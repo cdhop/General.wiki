@@ -27,7 +27,7 @@ First step, Generating the private key (omit the '-des3' if you don't want the p
 
 Second step, Generating the CSR
 
-     $ openssl openssl req -new -key yourdomain.key -out yourdomain.csr
+     $ openssl req -new -key yourdomain.key -out yourdomain.csr
 
 ## Sign CSRs/generate certificates
 
