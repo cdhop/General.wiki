@@ -73,6 +73,8 @@ Note: Django provides an administration framework by default.  In order to use i
 
 ***
 
+### Creating Applications
+
 While you have created the project, you still haven't done anything useful yet.  The project provides the initial framework, but you should create 'application(s)' inside your project to do useful things.  
 
 To create an application do the following:
