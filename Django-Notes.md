@@ -108,4 +108,8 @@ Use the following command to enter the shell:
 
 You will now enter the familiar '>>>' python shell and be able to import classes from your Django project and interact will them.  This environment can be an invaluable resource to troubleshoot your project and applications.
 
+***
 
+### Resources
+
+[Django Documentation and Tutorials (Version 1.6)](https://docs.djangoproject.com/en/1.6/)
