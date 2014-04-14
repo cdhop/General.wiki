@@ -96,3 +96,16 @@ This will create the following directory structure and files inside your main pr
 * tests.py is where you will create tests for your project
 * views.py 
 
+***
+
+### Django Python Shell Environment
+
+You can interact with your Django environment through a python shell.  
+
+Use the following command to enter the shell:
+
+    $ python manage.py shell
+
+You will now enter the familiar '>>>' python shell and be able to import classes from your Django project and interact will them.  This environment can be an invaluable resource to troubleshoot your project and applications.
+
+
