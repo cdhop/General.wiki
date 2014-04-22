@@ -1,6 +1,6 @@
 SSL/TLS is used to protect information users provide and get from websites.  If you want to do this on your sites you will need to generate a PKI private key and Certificate Signing Request (CSR).  The PKI private key will be kept on the webserver, and the CSR will be sent to a Certificate Authority (CA) to be signed.  The following command will enable you to create both.
 
-     $ openssl req -new -newkey rsa:2048 -nodes -keyout yourdomain.key -out yourdomain.csr
+     $ openssl req -new -newkey rsa:4096 -nodes -keyout yourdomain.key -out yourdomain.csr
 
 Openssl will prompt you for additional information, and after you have supplied the answers, then it will generate the key and CSR.
 
@@ -8,7 +8,7 @@ Openssl will prompt you for additional information, and after you have supplied 
 
 In case you are particularly security conscious, you can generate the private key so that it is encrypted.  Here is the same command as above, but without the '-nodes' option.
 
-     $ openssl req -new -newkey rsa:2048 -keyout yourdomain.key -out yourdomain.csr
+     $ openssl req -new -newkey rsa:4096 -keyout yourdomain.key -out yourdomain.csr
 
 ## Unencrypt an encrypted key
 
@@ -23,7 +23,7 @@ In case you are particularly security conscious, you can generate the private ke
 
 First step, Generating the private key (omit the '-des3' if you don't want the private key encrypted)
 
-     $ openssl genrsa -des3 -out yourdomain.key 2048
+     $ openssl genrsa -des3 -out yourdomain.key 4096
 
 Second step, Generating the CSR
 
