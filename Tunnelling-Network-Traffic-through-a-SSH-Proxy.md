@@ -9,4 +9,4 @@ Sshuttle is a "Transparent proxy server that works as a poor man's VPN. Forwards
      $ cd sshuttle
      $ ./sshuttle --dns -vvr username@sshserver 0/0
 
-This will tunnel all your network traffic through ssh to the sshserver (including DNS).  
+This will tunnel all your network traffic through ssh.
