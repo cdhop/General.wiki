@@ -34,5 +34,3 @@ Now all the changes you made will be added to the mainline of the project.
 It was useful, but now that you have merged your changes back into the 'master' branch it is probably a good idea to remove the branch you created in Step 1.
 
     $ git branch -d foo
-
-![Test](activelydisengaged.com)
