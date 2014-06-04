@@ -35,4 +35,4 @@ It was useful, but now that you have merged your changes back into the 'master' 
 
     $ git branch -d foo
 
-![](http://activelydisengaged.com/wp-content/uploads/2014/05/AD124.jpg)
+![This is some alt text!](http://activelydisengaged.com/wp-content/uploads/2014/05/AD124.jpg)
