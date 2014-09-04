@@ -20,4 +20,4 @@ One way to export data from MongoDB is the 'mongoexport' command.  Here's an exa
 
 One way to import data into MongoDB is the 'mongoimport' command.  Here's an example:
 
-   $ mongoimport -- host 127.0.0.1 --db mydb --collection customers --file customers.json
+    $ mongoimport -- host 127.0.0.1 --db mydb --collection customers --file customers.json
