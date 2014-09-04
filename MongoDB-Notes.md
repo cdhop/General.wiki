@@ -29,7 +29,9 @@ CRUD is an acronym for Create, Read/Retrieve, Update, and Delete (this basic ope
 
 The 'save' method/command is used to create documents.  You include the text of a JSON document as the parameter. For example:
 
-    > db.collection.save({ title: "Sixth Column", author: "Heinlein"})
+    > db.books.save({ title: "Sixth Column", author: "Heinlein"})
+
+Note: A collection is automatically created when the first document is saved into it.
 
 ### Read
 
@@ -56,3 +58,7 @@ Note: The '_id' field is automatically added to every document when they are cre
 The 'remove' method/command is used to remove documents.  While the method could be used without arguments (thereby removing all documents in the identified collection), it is usually used with an argument which specifies the criteria to identify the document(s) to be removed.  For example:
 
     > db.collection.remove({_id: ObjectId("52aa4ba340920f585c0000c1")})
+
+Note: You can remove the collection itself by using the 'drop' method.  For example:
+
+    > dv.collection.drop()
