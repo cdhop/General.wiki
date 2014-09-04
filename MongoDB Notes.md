@@ -1,7 +1,6 @@
 ### Description
 
-MongoDB is a BSON/JSON-based document database.  
-
+* MongoDB is a BSON/JSON-based document database.  
 * Each document is a JSON object.  
 * 'Documents' are kept in 'collections', and a 'database' can have several 'collections'.  
 * MongoDB enforces no schema, therefore each document may contain a unique set of fields/attributes (even if they are in the same collection).
