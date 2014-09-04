@@ -47,9 +47,11 @@ The problem with the output from this command is that it can be hard for a human
 
 ### Update
 
-The 'update' method/command is used to modify documents.  Usually, the arguments include two JSON Objects.  The first JSON Object argument specifies the criteria to identify the document(s) to be modified.  The second JSON Object argument specifies how the identified document(s) are to be modified.  For example:
+The 'update' method/command is used to modify documents.  Usually, the arguments include two JSON Objects.  The first JSON Object argument specifies the criteria to identify the document(s) to be modified.  The second JSON Object argument replaces (or changes) the identified document(s).  For example:
 
     > db.collection.update({_id: ObjectId("52aa4ba340920f585c0000c1")}, { $set: { field: "value"})
+
+In this example, it 'sets' the value of a field.  It is possible to replace the found document(s) with a completely new document provided in the second argument.
 
 Note: The '_id' field is automatically added to every document when they are created in MongoDB.
 
