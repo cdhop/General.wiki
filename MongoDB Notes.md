@@ -64,3 +64,20 @@ The 'remove' method/command is used to remove documents.  While the method could
 Note: You can remove the collection itself by using the 'drop' method.  For example:
 
     > dv.collection.drop()
+
+## Query Operators
+
+With the exception of Inserting/Creating documents, it is possible use query operators to identify/narrow the documents affected/retrieved by a query.  
+
+### Comparison
+
+These Query Operators are used to compare field values against values provided in the query.
+
+* $gt - Greater Than - Ex: > db.customers.find({acct_balance:{$gt:100000}})
+* $gte - Greater Than or Equal - Ex: > db.customers.find({acct_balance:{$gte:100000}})
+* $in - In a Set - Ex: > db.customers.find({type:{$in:{"checking","savings"}}})
+* $lt - Less Than - Ex: > db.customers.find({acct_balance:{$lt:100000}})
+* $lte - Less Than or Equal - Ex: > db.customers.find({acct_balance:{$lte:100000}})
+* $ne - Not Equal - Ex: > db.customers.find({acct_balance:{$ne:100000}})
+* $nin - Not In a Set - Ex: > db.customers.find({type:{$nin:{"checking","savings"}}})
+
