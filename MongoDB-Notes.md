@@ -27,11 +27,11 @@ CRUD is an acronym for Create, Read/Retrieve, Update, and Delete (this basic ope
 
 ### Create
 
-The 'save' method/command is used to create documents.  You include the text of a JSON document as the parameter. For example:
+The 'insert' method/command can be used to create documents.  You include the text of a JSON document as the parameter. For example:
 
-    > db.books.save({ title: "Sixth Column", author: "Heinlein"})
+    > db.books.insert({ title: "Sixth Column", author: "Heinlein"})
 
-Note: A collection is automatically created when the first document is saved into it.
+Note: A collection is automatically created when the first document is 'inserted' into it.  You can also use the 'save' method/command to create documents.
 
 ### Read
 
