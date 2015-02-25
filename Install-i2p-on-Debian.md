@@ -3,11 +3,11 @@ Using the current (stable) distribution of Debian, create and add the following 
     deb http://deb.i2p2.no/ stable main
     deb-src http://deb.i2p2.no/ stable main
 
-Download the repository signing key : [https://geti2p.net/_static/debian-repo.pub](https://geti2p.net/_static/debian-repo.pub)
+Download the repository signing key : [https://geti2p.net/_static/i2p-debian-repo.key.asc](https://geti2p.net/_static/i2p-debian-repo.key.asc)
 
 Add the downloaded key with the following command:
 
-    # apt-key add debian-repo.pub
+    # apt-key add i2p-debian-repo.key.asc
 
 Update your package manager:
 
