@@ -51,3 +51,6 @@ Use the example command below (changing the names as needed)
 
      $ openssl x509 -text -in yourdomain.crt -noout
 
+## To Create PFX files (Windows/IIS) 
+
+     $ openssl pkcs12 -export -out domain.pfx -inkey domain.com.key -in ../certs/domain.com.crt -certfile ../certs/chain.crt 
