@@ -14,4 +14,6 @@ Prerequisites
 
 Ubuntu/Debian Install [Instructions](http://pkg.jenkins-ci.org/debian/)
 
+Note: The default port for the web interface is 8080.
+
 
