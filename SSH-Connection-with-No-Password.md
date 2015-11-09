@@ -12,10 +12,14 @@ Before you connect to a remote machine using ssh you should verify its public ke
 When you setup a server, you can run the following command to obtain the fingerprint of its public key:
 
     $ ssh-keygen -l -f /etc/ssh/ssh_host_rsa_key.pub
+    $ ssh-keygen -l -f /etc/ssh/ssh_host_ecdsa_key.pub
+    $ ssh-keygen -l -f /etc/ssh/ssh_host_dsa_key.pub
 
 You should see something like the following as output:
 
     2048 f9:a0:eb:0a:61:e7:9b:43:4a:ec:1e:40:01:6b:17:e3  root@remote_machine (RSA)
+    256 28:5a:f3:27:e5:bb:5f:76:3d:61:61:62:64:9b:80:0f  root@remote_machine (ECDSA)
+    1024 b8:0f:e6:f0:11:8a:47:79:4a:04:f1:83:25:df:c2:39  root@remote_machine (DSA)
 
 The first number is its keysize.  The second element is the server's public key fingerprint.  It is this fingerprint that you should use to verify the server with.
 
