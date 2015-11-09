@@ -44,3 +44,11 @@ Note: ssh-copy-id is a available on most Linux distributions.  If you are in a M
 ## Step 3: Attempt a SSH connection using the installed keys
 
      $ ssh user@remote_machine
+
+## Getting ssh host keys using NMAP
+
+Another way to get your server's (or any server's) ssh host keys is to use NMAP.  For example:
+
+    $ nmap 127.0.0.1 --script ssh-hostkey
+
+This will cause all of your ssh host keys to be displayed.
