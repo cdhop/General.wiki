@@ -7,9 +7,9 @@ Useful if you frequently connect to a remote machine using ssh.
 
 ## Step 0: Trust the remote machine
 
-Before you connect to a remote machine using ssh you should verify its public key.  If it is different than what you expected, it is possible that someone is attempting a man-in-the-middle attack on you.  If already know the remote server's public key fingerprint, then you can use it.
+Before you connect to a remote machine using ssh you should verify its public key(s).  If it is different than what you expected, it is possible that someone is attempting a man-in-the-middle attack on you.  If already know the remote server's public key fingerprint(s), then you can use it.
 
-When you setup a server, you can run the following command to obtain the fingerprint of its public key:
+When you setup a server, you can run the following commanda to obtain the fingerprints of its public keys:
 
     $ ssh-keygen -l -f /etc/ssh/ssh_host_rsa_key.pub
     $ ssh-keygen -l -f /etc/ssh/ssh_host_ecdsa_key.pub
