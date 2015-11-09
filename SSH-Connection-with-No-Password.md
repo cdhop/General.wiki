@@ -13,24 +13,14 @@ The -t option allows you to specify the key type.  The -b option allows you to s
 
 You will be prompted to enter a filename and password (both can be left default/blank).
 
-## Step 2: Copy the public key to the remote machine
+## Step 2: Copy the public key to the remote account/machine
 
-     $ scp .ssh/id_rsa.pub username@remote_machine:remote_pub_key
+     $ ssh-copy-id user@remote_machine
 
-This will copy the key from the local machine to the home directory of the user on the remote machine.
+You will be prompted to enter the password for the account on the remote_machine.
 
-## Step 3: Append the copied key to the '.ssh/authorized_keys file'
+Note: ssh-copy-id is a available on most Linux distributions.  If you are in a Mac OS X environment, then you can add this command using [this Github repository](https://github.com/beautifulcode/ssh-copy-id-for-OSX).
 
-Login to the remote machine and use the following command:
-
-     $ cat remote_pub_key >> .ssh/authorized_keys
-
-## Step 4: Attempt a SSH connection using the installed keys
+## Step 3: Attempt a SSH connection using the installed keys
 
      $ ssh user@remote_machine
-
-If it does not work, there may be some changes on the remote server.
-
-*  You may need to change the permissions on the 'authorized_keys' file on the remote_machine:
-
-        $ chmod 640 authorized_keys
