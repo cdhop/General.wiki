@@ -15,7 +15,7 @@ When you setup a server, you can run the following command to obtain the fingerp
 
 You should see something like the following as output:
 
-    2048 f9:a0:eb:0a:61:e7:9b:43:4a:ec:1e:40:01:6b:17:e3  root@vagrant-ubuntu-trusty-64 (RSA)
+    2048 f9:a0:eb:0a:61:e7:9b:43:4a:ec:1e:40:01:6b:17:e3  root@remote_machine (RSA)
 
 The first number is its keysize.  The second element is the server's public key fingerprint.  It is this fingerprint that you should use to verify the server with.
 
