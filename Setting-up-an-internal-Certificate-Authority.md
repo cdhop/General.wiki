@@ -37,3 +37,7 @@ Until you install your CA root certificate, clients will not trust the certifica
 On linux systems the Openssl directory may vary (You can use the command: openssl version -d to find the directory).  You will want to put a copy of your CA's certificate in the 'certs' subdirectory.  After this you will need to run the 'c_rehash' command to get openssl to recognize/use your CA's certificate.
 
 On Mac OS X systems you will need to import your CA's certificate into the 'Keychain Access' utility, and then set it to trust the certificate.
+
+### Intermediate certificates
+
+Frequently, the root certificate is not used to directly issue the certificates that are utilized on servers.  Usually, the root certificate issues certificates for other keys, and it is these intermediary keys that are used to issue/sign the certificates used on the servers.  The root CA certificate spends most of its life on a hardware security module (HSM) inside the corporate safe, and occasionally gets pulled out and dusted off to sign or revoke intermediate certificates.
