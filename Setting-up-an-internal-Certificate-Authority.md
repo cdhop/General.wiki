@@ -20,7 +20,7 @@ That's it.  You have all that you need to start signing certificates.
 
 You need to generate a Certificate Signing Request (CSR).  The CSR will be used by your CA to create a signed certificate.  Use the following command on the host that you need a certificate for:
 
-    openssl req -new -newkey rsa:4096 -nodes -keyout your_host.key -out your_host.csr
+     # openssl req -new -newkey rsa:4096 -nodes -keyout your_host.key -out your_host.csr
 
 You will be prompted to enter some general information about your host/organization.
 
