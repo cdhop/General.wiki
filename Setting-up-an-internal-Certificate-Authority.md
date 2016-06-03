@@ -30,7 +30,9 @@ Copy the generated CSR to the host that you have your CA key and certificate on,
 
 Now you should copy the signed certificate and the CA certificate to the host you generated your CSR.
 
-### Installing your CA root certificate on the hosts that you wish to use your CA as a trust anchor.
+### Installing your CA root certificate
+
+Until you install your CA root certificate, clients will not trust the certificates signed by your CA. 
 
 On linux systems the Openssl directory may vary (You can use the command: openssl version -d to find the directory).  You will want to put a copy of your CA's certificate in the 'certs' subdirectory.  After this you will need to run the 'c_rehash' command to get openssl to recognize/use your CA's certificate.
 
