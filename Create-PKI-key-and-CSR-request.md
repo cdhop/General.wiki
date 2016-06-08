@@ -41,7 +41,7 @@ Use the example command below (changing the names as needed)
 
 ## View private key details
 
-     $ openssl rsa -text -in yourdomain.key
+     $ openssl rsa -text -in yourdomain.key -noout
 
 ## Create a CSR from an existing certificate
 
