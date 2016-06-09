@@ -57,7 +57,7 @@ Use the example command below (changing the names as needed)
 
 ## To Create an ECC (Elliptic Curve Cryptography) certificate
 
-A newer alternative to RSA-based certificates are ECC-based certificates. ECC-based certificates offer smaller keys with similar security to RSA-based keys. 
+A newer alternative to RSA-based certificates are ECC-based certificates. ECC-based certificates offer smaller keys with similar security to standard sized RSA-based keys. For example a 256 bit ECC key would provide the same security margin as a 3072 bit RSA key.
 
 First, generate the ECC key:
 
