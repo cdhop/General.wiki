@@ -54,3 +54,17 @@ Use the example command below (changing the names as needed)
 ## To Create PKCS12 files (usually used with Windows/IIS) 
 
      $ openssl pkcs12 -export -out domain.p12 -inkey domain.com.key -in ../certs/domain.com.crt -certfile ../certs/chain.crt 
+
+## To Create an ECC (Elliptic Curve Cryptography) certificate
+
+A newer alternative to RSA-based certificates are ECC-based certificates. ECC-based certificates offer smaller keys with similar security to RSA-based keys. 
+
+First, generate the ECC key:
+
+     $ openssl ecparam -out yourdomain.key -name prime256v1 -genkey
+
+Then, generate the CSR:
+
+    $ openssl req -new -key yourdomain.key -out yourdomain.csr
+
+All the other steps are the same as for RSA-based certificates/keys
