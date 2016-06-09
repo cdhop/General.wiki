@@ -42,4 +42,4 @@ On Mac OS X systems you will need to import your CA's certificate into the 'Keyc
 
 Frequently, the root certificate is not used to directly issue the certificates that are utilized on servers.  Usually, the root certificate issues certificates for other keys, and it is these intermediary keys that are used to issue/sign the certificates used on the servers.  The root CA certificate spends most of its life on a hardware security module (HSM) inside the corporate safe, and occasionally gets pulled out and dusted off to sign or revoke intermediate certificates.
 
-The root certificate will still need to be installed on the client machines, but the server will need to provide only only its certificate, but also the certificate(s) of the intermediary certificates (which were signed by the root CA).
+The root certificate will still need to be installed on the client machines, but the server will need to provide only its certificate, but also the certificate(s) of the intermediary certificates (which were signed by the root CA).
