@@ -68,3 +68,9 @@ Then, generate the CSR:
     $ openssl req -new -key yourdomain.key -out yourdomain.csr
 
 All the other steps are the same as for RSA-based certificates/keys
+
+### Available Curves
+
+In my example above, I used prime256v1.  I used this because it is well supported and has reasonable strength.  I you would like to see what other curves are available, run the following command:
+
+    $ openssl ecparam -list_curves
