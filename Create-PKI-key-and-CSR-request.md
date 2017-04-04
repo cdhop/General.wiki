@@ -33,7 +33,7 @@ Second step, Generating the CSR
 
 Use the example command below (changing the names as needed)
 
-     $ openssl x509 -req -days 365 -in yourdomain.csr -signkey yourdomain.key -out yourdomain.crt
+     $ openssl x509 -req -days 365 -in yourdomain.csr -CA yourca.crt -CAkey yourca.key -CAcreateserial -out yourdomain.crt
 
 ## View CSR details
 
