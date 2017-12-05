@@ -68,4 +68,37 @@ With your wireless adapter now in 'monitor' mode, run the following command:
 
     # airodump-ng <wireless adapter in monitor mode> --bssid <target network address> --channel <target network channel> --write <output file name> 
 
+You want to wait until airodump-ng has captured a four-way handshake (which occurs when a client device connects to an access point). It should look similar to the following:
+
+    sample output
+
+Once airodump-ng has captured a four-way handshake, then you can press 'Cntrl-C' to terminate the capture.
+
+# Crack the PSK
+
+Now we will use aircrack-ng to crack the pre-shared key.  In order to do this we need a list of common passwords.  I recommend using the '/usr/share/wordlist/rockyou.txt.gz' wordlist. If you use this wordlist, then copy and decompress it wit the following commands:
+
+    # cp /usr/share/wordlist/rockyou.txt.gz .
+    # gzip -d rockyou.txt.gz
+
+Then run aircrack-ng to crack the pre-shared key with the following command:
+
+    # aircrack-ng <capture output file> -w rockyou.txt (or another wordlist)
+
+This should generate output similar to the following:
+
+    sample output
+
+The line with 'KEY FOUND!' shows the pre-shared key.
+
 ## Practical Exercise
+
+Nothing teaches like doing it yourself.  Please use the steps/techniques above to crack my wireless lab.
+I grant you permission to utilize the techniques above on my wireless lab access point.
+
+The network name is: wireless-lab
+
+## Conclusion
+
+
+
