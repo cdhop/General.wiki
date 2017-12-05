@@ -28,7 +28,7 @@ In order to capture (and crack) the pre-shared key you will need a wireless adap
 
 Note: You must run the following commands with root privileges.
 
-# Identify your wireless adapter
+### Identify your wireless adapter
 
     # iwconfig
 
@@ -38,7 +38,7 @@ This should generate output similar to the following:
 
 'wlan0' is probably your primary wireless adapter.  If you have attached an external wireless adapter (for example one known to be capable of being placed into 'monitor' mode), then you may want to use wlan1 for this exercise.
 
-# Scan for available wireless networks
+### Scan for available wireless networks
 
 Run the following command:
 
@@ -50,7 +50,7 @@ This should generate output similar to the following:
 
 In order to target a wireless network, you should note the the Address, ESSID, and channel associated with that network.
 
-# Set the wireless interface in 'monitor' mode
+### Set the wireless interface in 'monitor' mode
 
 Run the following command:
 
@@ -62,7 +62,7 @@ This should generate output similar to the following:
 
 Hopefully, this will place the specified wireless adapter into 'monitor' mode.  You can check your adapters again using 'iwconfig', you should see that your specified wireless adapter now has a 'mon' appended to it.
 
-# Capture traffic
+### Capture traffic
 
 With your wireless adapter now in 'monitor' mode, run the following command:
 
@@ -74,7 +74,7 @@ You want to wait until airodump-ng has captured a four-way handshake (which occu
 
 Once airodump-ng has captured a four-way handshake, then you can press 'Cntrl-C' to terminate the capture.
 
-# Crack the PSK
+### Crack the PSK
 
 Now we will use aircrack-ng to crack the pre-shared key.  In order to do this we need a list of common passwords.  I recommend using the '/usr/share/wordlist/rockyou.txt.gz' wordlist. If you use this wordlist, then copy and decompress it wit the following commands:
 
