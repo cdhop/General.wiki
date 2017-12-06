@@ -34,7 +34,14 @@ Note: You must run the following commands with root privileges.
 
 This should generate output similar to the following:
 
-    sample output
+    wlan0     IEEE 802.11  ESSID:off/any  
+              Mode:Managed  Access Point: Not-Associated   Tx-Power=20 dBm   
+              Retry short  long limit:2   RTS thr:off   Fragment thr:off
+              Encryption key:off
+              Power Management:off
+
+    lo        no wireless extensions.
+
 
 'wlan0' is probably your primary wireless adapter.  If you have attached an external wireless adapter (for example one known to be capable of being placed into 'monitor' mode), then you may want to use wlan1 for this exercise.
 
@@ -45,8 +52,34 @@ Run the following command:
     # iwlist <wireless adapter> scanning
 
 This should generate output similar to the following:
-
-    sample output
+    wlan0     Scan completed :
+              Cell 05 - Address: F4:63:49:27:E8:B5
+                  Channel:1
+                  Frequency:2.412 GHz (Channel 1)
+                  Quality=70/70  Signal level=-27 dBm  
+                  Encryption key:on
+                  ESSID:"wireless-lab"
+                  Bit Rates:1 Mb/s; 2 Mb/s; 5.5 Mb/s; 11 Mb/s; 6 Mb/s
+                      9 Mb/s; 12 Mb/s; 18 Mb/s
+                  Bit Rates:24 Mb/s; 36 Mb/s; 48 Mb/s; 54 Mb/s
+                  Mode:Master
+                  Extra:tsf=00000009ccd85bbc
+                  Extra: Last beacon: 32ms ago
+                  IE: Unknown: 0012537072696E7457694669612D323745384234
+                  IE: Unknown: 010882848B960C121824
+                  IE: Unknown: 030101
+                  IE: Unknown: 2A0100
+                  IE: Unknown: 32043048606C
+                  IE: Unknown: 2D1A2C101EFF00000000000000000000000000000000000000000000
+                  IE: Unknown: 3D1601000000000000000000000000000000000000000000
+                  IE: IEEE 802.11i/WPA2 Version 1
+                      Group Cipher : TKIP
+                      Pairwise Ciphers (2) : TKIP CCMP
+                      Authentication Suites (1) : PSK
+                  IE: Unknown: DD180050F2020101000003A4000027A4000042435E0062322F00
+                  IE: Unknown: DD1E00904C332C101EFF00000000000000000000000000000000000000000000
+                  IE: Unknown: DD1A00904C3401000000000000000000000000000000000000000000
+                  IE: Unknown: DD0600E04C020160
 
 In order to target a wireless network, you should note the the Address, ESSID, and channel associated with that network.
 
