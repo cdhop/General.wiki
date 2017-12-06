@@ -123,7 +123,7 @@ Once airodump-ng has captured a four-way handshake, then you can press 'Cntrl-C'
 
 ### Crack the PSK
 
-Now we will use aircrack-ng to crack the pre-shared key.  In order to do this we need a list of common passwords.  I recommend using the '/usr/share/wordlist/rockyou.txt.gz' wordlist. If you use this wordlist, then copy and decompress it wit the following commands:
+Now we will use aircrack-ng to crack the pre-shared key.  In order to do this we need a list of common passwords.  I recommend using the '/usr/share/wordlist/rockyou.txt.gz' wordlist. If you use this wordlist, then copy and decompress it with the following commands:
 
     # cp /usr/share/wordlist/rockyou.txt.gz .
     # gzip -d rockyou.txt.gz
