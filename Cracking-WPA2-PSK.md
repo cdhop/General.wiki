@@ -35,17 +35,12 @@ Note: You must run the following commands with root privileges.
 This should generate output similar to the following:
 
     wlan0     IEEE 802.11  ESSID:off/any  
-
               Mode:Managed  Access Point: Not-Associated   Tx-Power=20 dBm 
-  
               Retry short  long limit:2   RTS thr:off   Fragment thr:off
-
               Encryption key:off
-
               Power Management:off
 
     lo        no wireless extensions.
-
 
 'wlan0' is probably your primary wireless adapter.  If you have attached an external wireless adapter (for example one known to be capable of being placed into 'monitor' mode), then you may want to use wlan1 for this exercise.
 
@@ -56,6 +51,7 @@ Run the following command:
     # iwlist <wireless adapter> scanning
 
 This should generate output similar to the following:
+
     wlan0     Scan completed :
               Cell 05 - Address: F4:63:49:27:E8:B5
                   Channel:1
