@@ -91,7 +91,13 @@ Run the following command:
 
 This should generate output similar to the following:
 
-    sample output
+    PHY	        Interface	Driver		Chipset
+
+    phy1	wlan0		rt2800usb	Ralink Technology, Corp. RT5370
+
+		(mac80211 monitor mode vif enabled for [phy1]wlan0 on [phy1]wlan0mon)
+		(mac80211 station mode vif disabled for [phy1]wlan0)
+
 
 Hopefully, this will place the specified wireless adapter into 'monitor' mode.  You can check your adapters again using 'iwconfig', you should see that your specified wireless adapter now has a 'mon' appended to it.
 
