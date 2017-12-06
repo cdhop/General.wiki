@@ -164,5 +164,6 @@ The network name is: wireless-lab
 
 ## Conclusion
 
+The point of this lab is to recognize how critical it is to use strong passwords to secure your WPA2 PSK wireless networks.
 
 Happy Hacking!
