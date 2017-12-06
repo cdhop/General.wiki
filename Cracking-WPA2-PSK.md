@@ -109,7 +109,15 @@ With your wireless adapter now in 'monitor' mode, run the following command:
 
 You want to wait until airodump-ng has captured a four-way handshake (which occurs when a client device connects to an access point). It should look similar to the following:
 
-    sample output
+    CH  1 ][ Elapsed: 2 mins ][ 2017-12-05 18:59 ][ WPA handshake: 14:91:82:FF:FF:FF                                         
+                                                                                                                            
+    BSSID              PWR RXQ  Beacons    #Data, #/s  CH  MB   ENC  CIPHER AUTH ESSID
+                                                                                                                            
+    14:91:82:FF:FF:FF  -36 100     1654      497    2   1  54e. WPA2 CCMP   PSK  wireless-lab                                      
+                                                                                                                            
+    BSSID              STATION            PWR   Rate    Lost    Frames  Probe                                                  
+                                                                                                                            
+    14:91:82:FF:FF:FF  9C:FC:01:5C:32:C8  -54    0e-24      0      501  
 
 Once airodump-ng has captured a four-way handshake, then you can press 'Cntrl-C' to terminate the capture.
 
