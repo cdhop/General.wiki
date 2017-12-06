@@ -35,9 +35,13 @@ Note: You must run the following commands with root privileges.
 This should generate output similar to the following:
 
     wlan0     IEEE 802.11  ESSID:off/any  
-              Mode:Managed  Access Point: Not-Associated   Tx-Power=20 dBm   
+
+              Mode:Managed  Access Point: Not-Associated   Tx-Power=20 dBm 
+  
               Retry short  long limit:2   RTS thr:off   Fragment thr:off
+
               Encryption key:off
+
               Power Management:off
 
     lo        no wireless extensions.
