@@ -7,7 +7,9 @@ Both the machine you are SSHing into and the machine you are connecting from nee
 In the /etc/tor/torrc file, un-comment the The Other Hidden Services lines so they look like this:
 
 `HiddenServiceDir /var/lib/tor/other_hidden_service/
+
 #HiddenServicePort 80 127.0.0.1:80
+
 HiddenServicePort 22 127.0.0.1:22`
 
 Restart the TOR service (to ensure the configuration change is in effect
@@ -19,7 +21,9 @@ Obtain the Onion service name of the SSH service in the /var/lib/tor/other_hidde
 In order to make connecting easy, create a config file in your user's .ssh directory with the following lines:
 
 `host hidden
+
    hostname hiddenservicename.onion
+
    proxyCommand ncat --proxy 127.0.0.1:9050 --proxy-type socks5 %h %p`
 
 Replace the hiddenservicename.onion with the hidden service name you obtained from the SSH server
