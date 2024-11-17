@@ -8,7 +8,7 @@ In the /etc/tor/torrc file, un-comment the The Other Hidden Services lines so th
 
 `HiddenServiceDir /var/lib/tor/other_hidden_service/
 
-#HiddenServicePort 80 127.0.0.1:80
+&nbsp;&nbsp;&nbsp;&nbsp;#HiddenServicePort 80 127.0.0.1:80
 
 HiddenServicePort 22 127.0.0.1:22`
 
@@ -22,7 +22,7 @@ In order to make connecting easy, create a config file in your user's .ssh direc
 
 `host hidden
 
-   hostname hiddenservicename.onion
+&nbsp;&nbsp;&nbsp;&nbsp;hostname hiddenservicename.onion
 
    proxyCommand ncat --proxy 127.0.0.1:9050 --proxy-type socks5 %h %p`
 
