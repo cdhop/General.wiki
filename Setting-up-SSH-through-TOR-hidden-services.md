@@ -19,7 +19,7 @@ Obtain the Onion service name of the SSH service in the /var/lib/tor/other_hidde
 In order to make connecting easy, create a config file in your user's .ssh directory with the following lines:
 
 `host hidden
-   hostname hiddenservicename.onion`
+   hostname hiddenservicename.onion
    proxyCommand ncat --proxy 127.0.0.1:9050 --proxy-type socks5 %h %p`
 
 Replace the hiddenservicename.onion with the hidden service name you obtained from the SSH server
